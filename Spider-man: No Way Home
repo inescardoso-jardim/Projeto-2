@@ -1,1 +1,28 @@
-
+<!DOCTYPE html>
+<html>
+   <head>
+      <title> Spider-Man: No Way Home </title>
+	  <Link  rel="stylesheet" href="estilo.css">
+	</head>
+	</body>
+	    <h1>Spider-Man: No Way</h1>
+		<h2>Developed by <a href="https://en.wikipedia.org/wiki/Spider-Man:_No_Way_Home">Spider-Man: No Way Home</a></h2>
+		<div class='destaque'>
+		  <p>In the film Spider-Man: No Way Home, Peter Parker asks Doctor Strange for help after his identity is revealed, but a spell goes wrong, bringing villains from other universes.</p>
+		</div>
+		<p>Today, we will talk about:</p>
+		<ul>
+		    <div class='characters'>
+			  <li>Characters</li>
+			</div>
+			<div class='cast'>
+			  <li>Cast</li>
+			</div>
+			<div class='movies'>
+			  <li>Other movies in the Spider-Man franchise</li>
+			</div>
+		</ul>
+		<img src="Spider-man.png" alt="Film poster">
+	</body>
+</html>
+		
