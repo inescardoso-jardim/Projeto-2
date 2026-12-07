@@ -1,0 +1,31 @@
+body {
+	background-color: black;
+}
+h1 {
+	color: red;
+	font-family: tahoma;
+}
+h2 {
+	color: darkred;
+	font-family: tahoma;
+}
+.destaque{
+	border: 2px solid red;
+	background-color: darkblue; 
+	color: white;
+}
+.characters{
+	color:red;
+}
+.cast {
+	color: blue;
+}
+.movies {
+	color: darkgoldenrod;
+}
+
+/* 
+1- A regra CSS mais difícil foi aplicar as classes, porque não estava a perceber como as ligar as classes do CSS às classes do HTML. 
+2- Tive um único problema durante os testes devido à organização das classes e à ordem de tópicos que escolhi, mas verificando o código corrigi-o.
+3- src: indica a localização de um ficheiro. Utilizei-o para inserir a imagem do spider-man, permitindo que esta aparecesse no site.
+ */
